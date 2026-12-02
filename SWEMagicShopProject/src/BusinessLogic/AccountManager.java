@@ -48,11 +48,6 @@ public class AccountManager {
         return accountDAO.createManagerAccount(name, surname, email, password);
     }
 
-    public ArrayList<Customer> showAllCustomers() {
-        AccountDAO accountDAO = new AccountDAO();
-        return accountDAO.viewAllCustomers();
-    }
-
     public Customer getCustomerByID(int customerID) {
         if (customerID <= 0) {
             System.out.println("Invalid customer ID.");

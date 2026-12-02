@@ -11,10 +11,6 @@ public class StoreManager {
 
     ItemDAO itemDAO;
 
-    public StoreManager(ItemDAO itemDAO) {
-        this.itemDAO = itemDAO;
-    }
-
     public StoreManager() {
         this.itemDAO = new ItemDAO();
     }

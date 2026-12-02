@@ -1,12 +1,9 @@
 package BusinessLogic;
 
-import DomainModel.Item;
 import DomainModel.Species;
 import DAO.CategoryDAO;
-import javafx.scene.image.Image;
 
 import java.io.File;
-import java.net.URL;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
@@ -40,17 +37,6 @@ public class Utilities {
         if (!saveFiles.exists() && !saveFiles.mkdirs()) {
             System.out.println("Unable to create folder");
         }
-    }
-
-    // Money conversion 10CP = 1SP and 10SP = 1GP
-    public static String normalizeCurrency(int copperAmount) {
-        int SPbalance = copperAmount / 10;
-        copperAmount = copperAmount % 10;
-
-        int GPbalance = SPbalance / 10;
-        SPbalance = SPbalance % 10;
-
-        return ("GP:" + GPbalance + "\n SP:" + SPbalance + "\n CP:" + copperAmount);
     }
 
     public static int[] normalizeCurrencyArray(int copperAmount) {
